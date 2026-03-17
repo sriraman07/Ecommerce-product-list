@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Fontawsome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="style.css">
+    <title>Product Gallery</title>
+</head>
+
+<body>
+<header>
+  <h1>Product Store</h1>
+  <input type="text" id="searchInput" placeholder="Search products...">
+
+  <!-- Filters -->
+  <div class="filters">
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+      <option value="beauty">Beauty</option>
+      <option value="fragrances">Fragrance</option>
+      <option value="groceries">Groceries</option>
+      <option value="furniture">Furniture</option>
+    </select>
+
+    <input type="number" id="priceFilter" placeholder="Max Price" min="0">
+  </div>
+</header>
+
+
+  
+  <!-- Pagination -->
+  <main>
+    <div id="productList" class="product-grid"></div>
+    <div id="pagination"></div>
+  </main>
+
+<!-- Product Modal -->
+<div id="productModal" class="modal hidden">
+  <div class="modal-content">
+    <span id="closeModal" class="close">&times;</span>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
